@@ -70,6 +70,14 @@
         "github": "https://github.com/dhakkann",
         "instagram": "https://instagram.com/dharme.sh"
       }
+    },
+    {
+      "name": "Virav Shah",
+      "role": "Core Team Member",
+      "bio": "Certified keyboard warrior who debugs biology and code with equal obsession. Runs on caffeine, curiosity, and clean commits — happiest when a stubborn bug finally compiles and a wet-lab experiment actually works on the first try (a rare event worth celebrating).",
+      "image": "https://raw.githubusercontent.com/KBG-IIT-Mandi/KBG_Links/main/Teams/virav-shah.jpg",
+      "socials": {
+      }
     }
   ]
 }
