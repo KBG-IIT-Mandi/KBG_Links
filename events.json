@@ -22,6 +22,12 @@
   ],
   "past": [
     {
+      "title": "KBG Hackathon",
+      "date": "2026-07-18",
+      "description": "A three-day hackathon where teams built innovative solutions at the intersection of biology and technology, collaborating from 18 to 20 July.",
+      "image": "https://raw.githubusercontent.com/KBG-IIT-Mandi/KBG_Links/main/Events/coming-soon.jpg"
+    },
+    {
       "title": "AI × Bio",
       "date": "2025-11-06",
       "description": "An introductory session exploring the convergence of artificial intelligence and biology through interactive discussions and medical dataset prediction exercises.",
